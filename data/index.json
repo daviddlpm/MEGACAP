@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T21:11:10+00:00",
+ "actualizado": "2027-01-02T09:00:33+00:00",
  "modo": "completo",
  "tickers": [
   "GOOGL",
@@ -13,10 +13,10 @@
    "nombre": "Alphabet Inc.",
    "precio": 281.25,
    "cambioPct": -0.28364,
-   "capitalizacion": 3417032340280.9995,
-   "per": 14.497748522580123,
-   "evEbitda": 10.338200924611241,
-   "evFcl": 166.8540710123563,
+   "capitalizacion": 3417547305656.0,
+   "per": 14.49993341220396,
+   "evEbitda": 10.339816715162469,
+   "evFcl": 166.88014916979793,
    "bpa": 19.056759379042692,
    "deudaNeta": -122165000000.0,
    "deudaNetaEbitda": null,
